@@ -1,45 +1,51 @@
-<!-- Banner ở đầu trang (có thể thay bằng link ảnh trường bạn hoặc banner tự thiết kế) -->
+<!-- Dark Terminal Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5876,100:4e4376&height=180&section=header&text=Hi%20there,%20I'm%20[Tên%20Bạn]!&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:00ff9d&height=170&section=header&text=Hello%20World!&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Information%20Security%20Student%20%7C%20Aspiring%20CTF%20Player&descAlignY=72&descSize=16" width="100%" />
 </p>
 
-<h3 align="center">🎓 Sinh viên ngành [Tên ngành] @ [Tên trường của bạn]</h3>
-
----
-
-### 👨‍🎓 Về mình (About Me)
-- 🏫 Hiện đang học tại: **[Tên trường Đại học/Cao đẳng]** (Khóa [202X - 202X])
-- 📚 Chuyên ngành: **[Ví dụ: Kỹ thuật phần mềm / Khoa học máy tính / ...]**
-- 🌱 Đang học & tìm hiểu: **[Ví dụ: React, Python, AI, ...]**
-- 🎯 Mục tiêu: **[Ví dụ: Tìm kiếm cơ hội thực tập Frontend / Backend]**
-- 📫 Liên hệ với mình qua: **[Email của bạn]**
-
----
-
-### 💻 Kỹ năng & Công nghệ (Tech Stack)
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,react,git,github,vscode" />
-</p>
-
----
-
-### 🚀 Dự án nổi bật / Đồ án môn học
-- **[Tên đồ án 1](https://github.com/username/ten-repo-1)** — Mô tả ngắn gọn về đồ án (Ví dụ: Web quản lý sinh viên bằng React & Node.js).
-- **[Tên đồ án 2](https://github.com/username/ten-repo-2)** — Mô tả ngắn gọn về đồ án.
-
----
-
-### 📊 Thống kê GitHub
+<!-- Typing SVG effect -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_CUA_BAN&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_CUA_BAN&layout=compact&theme=tokyonight" alt="Top Langs" height="160"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00FF9D&center=true&vCenter=true&width=600&lines=Studying+Information+Security+%40+OU+HCMC;Preparing+for+my+first+CTF+competitions;Learning+C%2B%2B%2C+Python+%26+JavaScript;root%40localhost%3A~%23+whoami" alt="Typing SVG" />
 </p>
 
 ---
 
-### 🌐 Kết nối với mình
+### `>_` Whoami
+- 🎓 **Education:** Information Security student at **Ho Chi Minh City Open University (OU)**
+- 🎯 **Goal:** Preparing to dive into **CTF (Capture The Flag)** competitions and build a strong foundation in cybersecurity
+- 🌱 **Currently Learning:** Cryptography, Web Exploitation, Reverse Engineering & Scripting
+- ⚡ **Fun fact:** Turning coffee and documentation into flags (soon! 🚩)
+- 📫 **Contact:** [mckiteretsu@gmail.com](mailto:mckiteretsu@gmail.com)
+
+---
+
+### `>_` Tech Stack & Languages
 <p align="left">
-  <a href="LINK_LINKEDIN" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="LINK_FACEBOOK" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="mailto:EMAIL_CUA_BAN"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,linux,git,github,vscode&theme=dark" />
+</p>
+
+---
+
+### `>_` Focus & Roadmap
+| Area | Status | Notes |
+|---|---|---|
+| **Programming** | 🔄 In Progress | C++, Python, JavaScript |
+| **CTF Fundamentals** | 🚀 Preparing | Practicing basic challenges & write-ups |
+| **Projects / Write-ups** | ⏳ Coming Soon | *First security tools & CTF write-ups coming soon!* |
+
+---
+
+### `>_` GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_CUA_BAN&show_icons=true&theme=chartreuse-dark&bg_color=0d1117&hide_border=true" alt="GitHub Stats" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_CUA_BAN&layout=compact&theme=chartreuse-dark&bg_color=0d1117&hide_border=true" alt="Top Languages" height="155" />
+</p>
+
+---
+
+### `>_` Connect With Me
+<p align="left">
+  <a href="mailto:mckiteretsu@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
