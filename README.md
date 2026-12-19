@@ -60,5 +60,5 @@ I'm currently documenting my journey as I learn and prepare for my first CTF com
 </p>
 
 <p align="center">
-  <sub><code>[EOF]</code> — Stay curious, learn constantly, and keep hacking safely.</sub>
+  <sub> Stay curious, learn constantly, and keep hacking safely .</sub>
 </p>
